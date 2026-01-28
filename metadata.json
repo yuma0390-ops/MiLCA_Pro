@@ -1,0 +1,7 @@
+{
+  "name": "Copy of MiLCA - LCA可視化・計算ツール",
+  "description": "製品のライフサイクル全体におけるCO2排出量を可視化・算出し、ホットスポット分析やプロセスフロー作成を行う包括的なLCAツールです。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
